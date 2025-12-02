@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019739036192",
+    "project_id": "fractar-8be88",
+    "storage_bucket": "fractar-8be88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019739036192:android:89c68310d1fbbd4f5f3a45",
+        "android_client_info": {
+          "package_name": "com.artcc.fractar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgcC7sBCPS_O6Q5ERLdRvQFgT1JcWKxyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
